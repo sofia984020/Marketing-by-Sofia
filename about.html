@@ -359,7 +359,7 @@ body[data-page="portfolio"] #work,body[data-page="services"] #services,body[data
 body:has(.contact-modal[open]){overflow:hidden}
 </style>
 <style>
-.profile-grid{grid-template-columns:minmax(0,1fr) minmax(160px,245px);gap:clamp(26px,6vw,85px)}.profile-portrait{box-sizing:border-box;max-width:204px;padding:7px;background:#fffaf5;border:1px solid #e2d7d7;border-radius:12px;justify-self:center;box-shadow:0 9px 25px #43334210}.profile-portrait img{border-radius:7px;aspect-ratio:3/4;object-fit:contain;height:auto;transform:none!important;cursor:default}@media(max-width:700px){.profile-grid{grid-template-columns:1fr;gap:20px}.profile-portrait{max-width:128px;padding:4px;justify-self:center;margin:0}.profile-intro{padding-bottom:29px}}
+.profile-grid{grid-template-columns:minmax(0,1fr) minmax(200px,300px);gap:clamp(26px,6vw,85px)}.profile-portrait{box-sizing:border-box;max-width:278px;padding:0;background:transparent;border:0;border-radius:9px;justify-self:center;box-shadow:none}.profile-portrait img{border:0;box-shadow:none;border-radius:9px;aspect-ratio:3/4;object-fit:contain;height:auto;transform:none!important;cursor:default}@media(max-width:700px){.profile-grid{grid-template-columns:1fr;gap:21px}.profile-portrait{max-width:166px;padding:0;justify-self:center;margin:0}.profile-intro{padding-bottom:29px}}
 </style>
 </head>
 <body id="top" data-page="about">
@@ -368,7 +368,7 @@ body:has(.contact-modal[open]){overflow:hidden}
 <section class="profile-intro"><div class="wrap profile-grid">
 <div><p class="eyebrow">Digital Marketing Specialist</p><h1>I’m <em>Sofia.</em></h1><p class="profile-lead">I help businesses explain what they do, reach the right people and turn that interest into real opportunities.</p><p class="profile-summary">With a Master’s degree in Digital Marketing and hands-on experience in B2B industries, I turn complex products and services into clear, compelling digital experiences.</p>
 <div class="profile-metrics"><div class="profile-metric"><strong>+2 years</strong><p>Marketing Manager experience across the construction materials and marine equipment industries.</p></div><div class="profile-metric"><div class="metric-en" lang="en"><strong>10 years</strong><p>Of learning since my 2016 baccalaureate, from business school to hands-on digital marketing.</p></div><div class="metric-fr" lang="fr"><strong>10 ans</strong><p>D’apprentissage depuis mon bac en 2016, de l’école de commerce à la pratique du marketing digital.</p></div></div></div></div>
-<figure class="profile-portrait"><img src="assets/sofia-editorial-portrait.webp" width="240" height="320" alt="Stylized portrait of Sofia working at her desk" decoding="async"></figure>
+<figure class="profile-portrait"><img src="assets/sofia-editorial-portrait-v2.webp" width="336" height="448" alt="Stylized portrait of Sofia working at her desk" decoding="async"></figure>
 </div></section>
 <section class="profile-section"><div class="wrap"><h2 class="section-heading">Experience</h2><div class="profile-experience">
 <article class="profile-card"><p class="eyebrow">In-house</p><h3>Marketing Manager</h3><p class="context">LASFA Group &amp; Scan Pêche · B2B</p><p>Managing digital marketing for construction materials and professional marine and fishing equipment, with a focus on brand visibility, customer acquisition and sales enablement.</p><ul><li>Digital strategy, website development and e-commerce</li><li>Paid campaigns, SEO and performance tracking</li><li>Product catalogues, brochures and creative content</li></ul></article>
@@ -401,7 +401,7 @@ const header=document.querySelector('.nav');const bar=document.querySelector('.s
 function updateLayout(){document.documentElement.style.setProperty('--header-height',header.offsetHeight+'px');const total=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(total>0?Math.min(1,Math.max(0,scrollY/total)):0)+')';}
 window.addEventListener('scroll',updateLayout,{passive:true});window.addEventListener('resize',updateLayout,{passive:true});updateLayout();
 </script>
-<script src="language.js?v=editorial-1" defer></script>
+<script src="language.js?v=impact-3" defer></script>
 <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a><script>
 (()=>{const btn=document.querySelector('.back-to-top');if(!btn)return;function update(){btn.classList.toggle('is-visible',window.scrollY>320)}window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update,{passive:true});update();btn.addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});})();
 </script>
