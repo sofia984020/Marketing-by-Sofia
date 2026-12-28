@@ -374,11 +374,12 @@ footer.contact#contact .eyebrow{font-size:14px}footer.contact#contact .contact-l
 /* Refined footer spacing and subtle animated typography */
 footer.contact#contact{padding-top:54px}footer.contact#contact h2{font-size:clamp(34.2px,4.95vw,64.8px);color:#fffaf8}@supports ((background-clip:text) or (-webkit-background-clip:text)){footer.contact#contact h2{background-image:linear-gradient(110deg,#fffaf8 15%,#e2cbe9 35%,#f5e3d7 50%,#fffaf8 70%);background-size:250% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:footerTitleGlow 12s ease-in-out infinite alternate}}@keyframes footerTitleGlow{from{background-position:0% 50%}to{background-position:100% 50%}}@media(max-width:700px){footer.contact#contact{padding-top:38px}}@media(prefers-reduced-motion:reduce){footer.contact#contact h2{animation:none;background-position:50% 50%}}@media(forced-colors:active){footer.contact#contact h2{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
 </style><style>
-/* Dark plum hero — slow, lightweight animated light */
-body[data-page="home"] .hero{background:linear-gradient(135deg,#211725 0%,#302033 55%,#251a2a 100%);color:#fffaf8}
-body[data-page="home"] .hero::before{inset:-24%;background:radial-gradient(ellipse at 24% 32%,rgba(153,92,153,.44),transparent 41%),radial-gradient(ellipse at 80% 72%,rgba(117,72,135,.50),transparent 46%);animation:heroPlumDrift 16s ease-in-out infinite alternate;z-index:-2;pointer-events:none}
-body[data-page="home"] .hero::after{content:"";position:absolute;inset:-18%;background:radial-gradient(ellipse at 82% 16%,rgba(188,125,176,.24),transparent 36%),radial-gradient(ellipse at 12% 88%,rgba(112,79,139,.32),transparent 38%);animation:heroPlumDrift 21s ease-in-out infinite alternate-reverse;z-index:-1;pointer-events:none}
-@keyframes heroPlumDrift{0%{transform:translate3d(-7%,-4%,0) scale(1)}50%{transform:translate3d(4%,6%,0) scale(1.04)}100%{transform:translate3d(9%,-6%,0) scale(1.12)}}
+/* Dark plum — visible, flowing gradient across the entire hero */
+body[data-page="home"] .hero{background:linear-gradient(125deg,#24182c 0%,#493150 24%,#724775 43%,#3a2848 63%,#633b65 83%,#291d32 100%);background-size:300% 300%;background-position:8% 26%;animation:heroGradientFlow 9s ease-in-out infinite alternate;color:#fffaf8}
+@keyframes heroGradientFlow{0%{background-position:8% 26%}48%{background-position:94% 70%}100%{background-position:34% 100%}}
+body[data-page="home"] .hero::before{inset:-24%;background:radial-gradient(ellipse at 24% 32%,rgba(203,143,198,.22),transparent 41%);animation:heroPlumDrift 11s ease-in-out infinite alternate;z-index:-2;pointer-events:none}
+body[data-page="home"] .hero::after{content:"";position:absolute;inset:-18%;background:radial-gradient(ellipse at 82% 16%,rgba(183,125,190,.18),transparent 40%);animation:heroPlumDrift 14s ease-in-out infinite alternate-reverse;z-index:-1;pointer-events:none}
+@keyframes heroPlumDrift{0%{transform:translate3d(-17%,-8%,0) scale(1)}100%{transform:translate3d(18%,12%,0) scale(1.12)}}
 body[data-page="home"] .hero .eyebrow{color:#eee0ef}
 body[data-page="home"] .hero h1{color:#fffaf8}
 body[data-page="home"] .hero h1 .gradient,body[data-page="home"] .hero h1 em{background:none;color:#fffaf8;-webkit-text-fill-color:currentColor;animation:none}
@@ -389,7 +390,7 @@ body[data-page="home"] .hero .button:hover{background:#fff;border-color:#fff;col
 body[data-page="home"] .hero .button.secondary{background:transparent;border-color:#c4adc9;color:#fffaf8}
 body[data-page="home"] .hero .button.secondary:hover{background:rgba(255,255,255,.13);border-color:#fff;color:#fff}
 body[data-page="home"] .hero a:focus-visible{outline-color:#f1ccff}
-@media(prefers-reduced-motion:reduce){body[data-page="home"] .hero::before,body[data-page="home"] .hero::after,body[data-page="home"] .hero h1 .gradient,body[data-page="home"] .hero h1 em{animation:none;background-position:50% 50%}}
+@media(prefers-reduced-motion:reduce){body[data-page="home"] .hero,body[data-page="home"] .hero::before,body[data-page="home"] .hero::after,body[data-page="home"] .hero h1 .gradient,body[data-page="home"] .hero h1 em{animation:none;background-position:50% 50%}}
 @media(forced-colors:active){body[data-page="home"] .hero h1 .gradient,body[data-page="home"] .hero h1 em{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
 </style><style>.brand .brand-mark{object-fit:contain;object-position:center;animation:sa-mark-in .65s ease-out both}@keyframes sa-mark-in{from{opacity:0;scale:.94}to{opacity:1;scale:1}}@media(prefers-reduced-motion:reduce){.brand .brand-mark{animation:none}}</style>
 <style id="visual-gallery-style">
